@@ -7,7 +7,7 @@ Repository penyimpanan terpusat untuk file APK Android — dirapikan dengan **fo
 ```text
 FileApk/
 ├── Catalyst/
-│   ├── Catalyst-v3.9.8-release.apk
+│   ├── Catalyst-v3.9.9-release.apk
 │   └── version.json
 ├── NontonYukk/
 │   └── NontonYukk.apk
@@ -22,13 +22,13 @@ FileApk/
 ## 1. Catalyst (Keuangan, Bisnis & Resepsi AI)
 
 - **Folder:** [`Catalyst/`](./Catalyst)
-- **File APK:** [`Catalyst-v3.9.8-release.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/Catalyst/Catalyst-v3.9.8-release.apk)
+- **File APK:** [`Catalyst-v3.9.9-release.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/Catalyst/Catalyst-v3.9.9-release.apk)
 - **Manifest Update:** [`Catalyst/version.json`](https://raw.githubusercontent.com/bobby175/FileApk/main/Catalyst/version.json)
-- **Versi:** `v3.9.8` (`versionCode 34`)
-- **Ukuran:** 37.53 MB
+- **Versi:** `v3.9.9` (`versionCode 35`)
+- **Ukuran:** 37.56 MB
 - **Minimum Android:** Android 7.0 (API 24)
 - **Package:** `com.catalyst.allinone`
-- **SHA-256:** `4c05f8df857135dbc371570dc8b0ea87de05864bfc0024a480a1cd235fda7a82`
+- **SHA-256:** `d9052b35b419ad74819d333cd2b0a1d010e52d05029bf1c69731b35d66dbb0ff`
 
 ### Fitur Utama Catalyst
 - Pencatatan keuangan pribadi, Mode Bisnis (Laba Rugi), dan Rekap Amplop & Kado Resepsi (Cloud Google Sheets / Lokal Offline).
