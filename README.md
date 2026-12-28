@@ -60,13 +60,13 @@ FileApk/
 ## 3. ScanPDF (Scanner Dokumen AI, Alat PDF & Brankas Terenkripsi)
 
 - **Folder:** [`ScanPDF/`](./ScanPDF)
-- **File APK:** [`ScanPDF.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/ScanPDF/ScanPDF.apk) · ([GitHub Release `scanpdf-v1.1.0`](https://github.com/bobby175/FileApk/releases/download/scanpdf-v1.1.0/ScanPDF.apk))
+- **File APK:** [`ScanPDF.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/ScanPDF/ScanPDF.apk) · ([GitHub Release `scanpdf-v1.1.1`](https://github.com/bobby175/FileApk/releases/download/scanpdf-v1.1.1/ScanPDF.apk))
 - **Manifest Update:** [`ScanPDF/version.json`](https://raw.githubusercontent.com/bobby175/FileApk/main/ScanPDF/version.json)
-- **Versi:** `v1.1.0` (`versionCode 2`)
+- **Versi:** `v1.1.1` (`versionCode 3`)
 - **Ukuran:** 40.52 MB (`arm64-v8a`, `armeabi-v7a`)
 - **Minimum Android:** Android 7.0 (API 24)
 - **Package:** `com.scanpdf.app`
-- **SHA-256:** `fd1ce1e1fe46af25f819979ab32e6b030931cf1d26a8389699c6e722ab96fec9`
+- **SHA-256:** `9c1eb72352e6468caa09c3e35d8edb6a117db7a6180fe4c51a0b96dcfff9fdb7`
 
 ### Fitur Utama ScanPDF
 - **Scanner Dokumen Presisi & AI**: Google ML Kit Document Scanner + Kamera Live dengan 8-point mesh dewarp, auto-deskew, ukuran kertas kustom (A4, F4, Letter, Legal, KTP, mm/cm/inch), filter AI & penyesuaian real-time 60 FPS.

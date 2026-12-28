@@ -1,21 +1,19 @@
 {
   "appName": "ScanPDF",
   "packageName": "com.scanpdf.app",
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "versionName": "1.1.1",
   "apkFileName": "ScanPDF.apk",
-  "downloadUrl": "https://github.com/bobby175/FileApk/releases/download/scanpdf-v1.1.0/ScanPDF.apk",
+  "downloadUrl": "https://github.com/bobby175/FileApk/releases/download/scanpdf-v1.1.1/ScanPDF.apk",
   "fallbackUrl": "https://raw.githubusercontent.com/bobby175/FileApk/main/ScanPDF/ScanPDF.apk",
-  "sha256": "fd1ce1e1fe46af25f819979ab32e6b030931cf1d26a8389699c6e722ab96fec9",
-  "fileSizeBytes": 42488016,
+  "sha256": "9c1eb72352e6468caa09c3e35d8edb6a117db7a6180fe4c51a0b96dcfff9fdb7",
+  "fileSizeBytes": 42488012,
   "minSdk": 24,
   "changelog": [
-    "Brankas Berkas Penting terenkripsi AES-256-GCM (KTP, KK, Ijazah, NPWP) dengan kunci Sidik Jari, PIN Layar HP, atau PIN Custom",
-    "Bagikan berkas Brankas ke WhatsApp / Drive dalam bentuk PDF ber-password AES-256 + watermark verifikasi opsional",
-    "Edit Teks di halaman PDF, Tanda Tangan transparan, dan Watermark langsung di atas halaman",
-    "PDF Viewer bawaan untuk WhatsApp lengkap dengan menu Tools & pembuka PDF ber-password",
-    "Tampilan & logo baru bergaya Smooth & Light dengan Floating Pill Navigation Dock",
-    "Fitur Cek & Unduh Update di dalam aplikasi + hapus file APK otomatis selesai instalasi"
+    "Perbaikan bug: berpindah dari menu Brankas ke Dokumen atau Alat PDF (maupun tombol Back) tidak lagi memunculkan popup login Sidik Jari/PIN",
+    "Status aktif tab Brankas dipindahkan ke StateFlow reaktif dengan pembatalan BiometricPrompt otomatis saat keluar tab",
+    "Brankas Berkas Penting AES-256 + Bagikan PDF Ber-Password + Edit Teks/TTD/Watermark + tampilan Smooth & Light",
+    "Fitur Update otomatis dalam aplikasi + hapus file APK otomatis setelah instalasi selesai"
   ],
   "updatedAt": "2026-12-28"
 }
