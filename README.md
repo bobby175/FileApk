@@ -9,8 +9,12 @@ FileApk/
 ├── Catalyst/
 │   ├── Catalyst-v3.9.8-release.apk
 │   └── version.json
-└── NontonYukk/
-    └── NontonYukk.apk
+├── NontonYukk/
+│   └── NontonYukk.apk
+└── ScanPDF/
+    ├── ScanPDF.apk
+    ├── version.json
+    └── README.md
 ```
 
 ---
@@ -50,3 +54,25 @@ FileApk/
 - Browser streaming bawaan dengan **Anti-Iklan** (3.865+ domain iklan/tracker/popunder), pemblokir popup tab baru, pemblokir redirect berbahaya, dan filter kosmetik/overlay.
 - Pemutar video fullscreen otomatis landscape.
 - Mendukung HP, tablet, dan **Android TV** (navigasi D-pad + Leanback launcher).
+
+---
+
+## 3. ScanPDF (Scanner Dokumen AI, Alat PDF & Brankas Terenkripsi)
+
+- **Folder:** [`ScanPDF/`](./ScanPDF)
+- **File APK:** [`ScanPDF.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/ScanPDF/ScanPDF.apk) · ([GitHub Release `scanpdf-v1.1.0`](https://github.com/bobby175/FileApk/releases/download/scanpdf-v1.1.0/ScanPDF.apk))
+- **Manifest Update:** [`ScanPDF/version.json`](https://raw.githubusercontent.com/bobby175/FileApk/main/ScanPDF/version.json)
+- **Versi:** `v1.1.0` (`versionCode 2`)
+- **Ukuran:** 40.52 MB (`arm64-v8a`, `armeabi-v7a`)
+- **Minimum Android:** Android 7.0 (API 24)
+- **Package:** `com.scanpdf.app`
+- **SHA-256:** `fd1ce1e1fe46af25f819979ab32e6b030931cf1d26a8389699c6e722ab96fec9`
+
+### Fitur Utama ScanPDF
+- **Scanner Dokumen Presisi & AI**: Google ML Kit Document Scanner + Kamera Live dengan 8-point mesh dewarp, auto-deskew, ukuran kertas kustom (A4, F4, Letter, Legal, KTP, mm/cm/inch), filter AI & penyesuaian real-time 60 FPS.
+- **OCR → File Digital Asli**: Ubah hasil scan menjadi PDF vektor asli, dokumen Word (`.docx`), serta tabel siap salin ke Excel/CSV.
+- **PDF Viewer & Menu Tools**: Muncul langsung saat membuka PDF dari WhatsApp/File Manager lengkap dengan menu Tools & pembuka PDF ber-password.
+- **Edit Teks PDF, Tanda Tangan & Watermark**: Deteksi & ubah teks pada halaman PDF, Tip-Ex, tanda tangan transparan + impor foto TTD, dan watermark live.
+- **Alat PDF Lengkap**: Gabung PDF & setarakan ukuran seluruh halaman, ubah ukuran kertas, kompres PDF, rotasi, hapus, urutkan ulang, dan ekstrak halaman ke PDF/PNG.
+- **Brankas Berkas Penting (AES-256-GCM)**: Simpan KTP, KK, Ijazah, NPWP, BPJS dengan kunci Sidik Jari / Kunci Layar HP / PIN Custom, blokir screenshot (`FLAG_SECURE`), dan **Bagikan ke WhatsApp / Drive dalam bentuk PDF ber-password AES-256** (+ watermark verifikasi opsional).
+- **Update langsung di dalam aplikasi** (cek otomatis dari `ScanPDF/version.json`, verifikasi SHA-256, unduh in-app, dan **hapus otomatis file APK setelah selesai diinstal**).

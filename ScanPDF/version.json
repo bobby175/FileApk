@@ -1,0 +1,21 @@
+{
+  "appName": "ScanPDF",
+  "packageName": "com.scanpdf.app",
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkFileName": "ScanPDF.apk",
+  "downloadUrl": "https://github.com/bobby175/FileApk/releases/download/scanpdf-v1.1.0/ScanPDF.apk",
+  "fallbackUrl": "https://raw.githubusercontent.com/bobby175/FileApk/main/ScanPDF/ScanPDF.apk",
+  "sha256": "fd1ce1e1fe46af25f819979ab32e6b030931cf1d26a8389699c6e722ab96fec9",
+  "fileSizeBytes": 42488016,
+  "minSdk": 24,
+  "changelog": [
+    "Brankas Berkas Penting terenkripsi AES-256-GCM (KTP, KK, Ijazah, NPWP) dengan kunci Sidik Jari, PIN Layar HP, atau PIN Custom",
+    "Bagikan berkas Brankas ke WhatsApp / Drive dalam bentuk PDF ber-password AES-256 + watermark verifikasi opsional",
+    "Edit Teks di halaman PDF, Tanda Tangan transparan, dan Watermark langsung di atas halaman",
+    "PDF Viewer bawaan untuk WhatsApp lengkap dengan menu Tools & pembuka PDF ber-password",
+    "Tampilan & logo baru bergaya Smooth & Light dengan Floating Pill Navigation Dock",
+    "Fitur Cek & Unduh Update di dalam aplikasi + hapus file APK otomatis selesai instalasi"
+  ],
+  "updatedAt": "2026-12-28"
+}
