@@ -10,7 +10,8 @@ FileApk/
 │   ├── Catalyst-v3.9.11-release.apk
 │   └── version.json
 ├── NontonYukk/
-│   └── NontonYukk.apk
+│   ├── NontonYukk.apk
+│   └── version.json
 └── ScanPDF/
     ├── ScanPDF.apk
     ├── version.json
@@ -41,20 +42,22 @@ FileApk/
 ## 2. NontonYukk
 
 - **Folder:** [`NontonYukk/`](./NontonYukk)
-- **File APK:** [`NontonYukk.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/NontonYukk.apk) · ([Releases Latest](https://github.com/bobby175/FileApk/releases/latest/download/NontonYukk.apk))
-- **Versi:** `v1.1.0`
-- **Ukuran:** 1.9 MB
+- **File APK:** [`NontonYukk.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/NontonYukk.apk) · ([GitHub Release `v1.2.0`](https://github.com/bobby175/FileApk/releases/download/v1.2.0/NontonYukk.apk))
+- **Manifest Update:** [`NontonYukk/version.json`](https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/version.json)
+- **Versi:** `v1.2.0` (`versionCode 3`)
+- **Ukuran:** 1.92 MB
 - **Minimum Android:** Android 7.0 (API 24)
 - **Package:** `com.nontonyukk.app`
-- **SHA-256:** `0b67b06e2adae1a3a651938a47e4f4ad67b58a7d0f9cf81e0ee534cfd8a7b3dc`
+- **SHA-256:** `c217d00916578a90f28c1b843f311284708ef0fcf07b99424e1553ace89484d3`
 
 ### Fitur Utama NontonYukk
+- **Update langsung di dalam aplikasi** (cek rilis otomatis tiap 6 jam & manual dari Pengaturan, unduh dengan progress bar, dan **hapus otomatis file APK setelah update terpasang**).
 - Daftar situs sinkron otomatis secara berkala (tiap 30 menit, plus saat dibuka ulang setelah >15 menit) dari web NontonYukk dengan cache offline.
 - Halaman **Pengaturan** native yang bersih (toggle auto-refresh, status sinkronisasi terakhir, pengecualian situs, salin Private DNS AdGuard, cek update APK).
 - Browser streaming bawaan dengan **Anti-Iklan** (3.865+ domain iklan/tracker/popunder), pemblokir popup tab baru, pemblokir redirect berbahaya, dan filter kosmetik/overlay.
+- Riwayat terakhir dibuka dengan tombol Hapus yang responsif & tahan chip untuk menghapus satu item.
 - Pemutar video fullscreen otomatis landscape.
 - Mendukung HP, tablet, dan **Android TV** (navigasi D-pad + Leanback launcher).
-
 ---
 
 ## 3. ScanPDF (Scanner Dokumen AI, Alat PDF & Brankas Terenkripsi)
