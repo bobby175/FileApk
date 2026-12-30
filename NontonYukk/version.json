@@ -1,18 +1,18 @@
 {
   "appName": "NontonYukk",
   "packageName": "com.nontonyukk.app",
-  "versionCode": 5,
-  "versionName": "1.3.1",
+  "versionCode": 6,
+  "versionName": "1.3.2",
   "apkFileName": "NontonYukk.apk",
-  "downloadUrl": "https://github.com/bobby175/FileApk/releases/download/v1.3.1/NontonYukk.apk",
+  "downloadUrl": "https://github.com/bobby175/FileApk/releases/download/v1.3.2/NontonYukk.apk",
   "fallbackUrl": "https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/NontonYukk.apk",
-  "sha256": "4aff571d3d562722ff2831c842d7d9d5cb9dfdb54d5c4d8b93acdcbdcb27da5b",
-  "fileSizeBytes": 2035790,
+  "sha256": "7f675bdf642aa5ad9163b37aa35c607729f37b7e62ff40d872d200e6bcd719ea",
+  "fileSizeBytes": 2049947,
   "minSdk": 24,
   "changelog": [
-    "Perbaikan sinkronisasi Nobar untuk situs streaming modern (SPA/pushState) lewat doUpdateVisitedHistory & JS URL watcher",
-    "Perbaikan selisih jam HP vs server (patokan waktu kini diambil dari UTC server)",
-    "Tambahan pendingSync agar link film tidak pernah terbuang saat layar belum aktif kembali + retry otomatis"
+    "Nobar kini otomatis menyinkronkan Play, Pause, dan Seek video (termasuk player di dalam iframe lintas domain) lengkap dengan posisi detik",
+    "Sinkronisasi susulan otomatis saat viewer masih memuat player ketika host menekan Play/Pause",
+    "Fitur baru Layar Tetap Menyala saat aplikasi dibuka (otomatis kembali sleep saat di-close/minimize), bisa diatur di Pengaturan"
   ],
   "updatedAt": "2026-12-30"
 }
