@@ -42,13 +42,13 @@ FileApk/
 ## 2. NontonYukk
 
 - **Folder:** [`NontonYukk/`](./NontonYukk)
-- **File APK:** [`NontonYukk.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/NontonYukk.apk) · ([GitHub Release `v1.3.3`](https://github.com/bobby175/FileApk/releases/download/v1.3.3/NontonYukk.apk))
+- **File APK:** [`NontonYukk.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/NontonYukk.apk) · ([GitHub Release `v1.3.4`](https://github.com/bobby175/FileApk/releases/download/v1.3.4/NontonYukk.apk))
 - **Manifest Update:** [`NontonYukk/version.json`](https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/version.json)
-- **Versi:** `v1.3.3` (`versionCode 7`)
+- **Versi:** `v1.3.4` (`versionCode 8`)
 - **Ukuran:** 1.96 MB
 - **Minimum Android:** Android 7.0 (API 24)
 - **Package:** `com.nontonyukk.app`
-- **SHA-256:** `2c0a01110386279217f512f5654b0248d3f4a8e2dfe344c9e3e79f22a1694532`
+- **SHA-256:** `29bdc0e4fad0be3f5b69eff6acef1b018aeab48e2dc471b8cd7e1478e157c250`
 
 ### Fitur Utama NontonYukk
 - **Menu Nobar lintas jaringan (Wi-Fi/4G/5G)** dengan kode rahasia room (enkripsi **AES-256-GCM**): saat host membuka link film, pindah episode, reload, scroll, ganti server/iframe player, mengubah kecepatan putar, **Play / Pause / Seek**, atau masuk **layar penuh**, perangkat lain otomatis ikut sinkron + snapshot saat viewer bergabung.
