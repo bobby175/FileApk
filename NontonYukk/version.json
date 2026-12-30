@@ -1,18 +1,18 @@
 {
   "appName": "NontonYukk",
   "packageName": "com.nontonyukk.app",
-  "versionCode": 6,
-  "versionName": "1.3.2",
+  "versionCode": 7,
+  "versionName": "1.3.3",
   "apkFileName": "NontonYukk.apk",
-  "downloadUrl": "https://github.com/bobby175/FileApk/releases/download/v1.3.2/NontonYukk.apk",
+  "downloadUrl": "https://github.com/bobby175/FileApk/releases/download/v1.3.3/NontonYukk.apk",
   "fallbackUrl": "https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/NontonYukk.apk",
-  "sha256": "7f675bdf642aa5ad9163b37aa35c607729f37b7e62ff40d872d200e6bcd719ea",
-  "fileSizeBytes": 2049947,
+  "sha256": "2c0a01110386279217f512f5654b0248d3f4a8e2dfe344c9e3e79f22a1694532",
+  "fileSizeBytes": 2058755,
   "minSdk": 24,
   "changelog": [
-    "Nobar kini otomatis menyinkronkan Play, Pause, dan Seek video (termasuk player di dalam iframe lintas domain) lengkap dengan posisi detik",
-    "Sinkronisasi susulan otomatis saat viewer masih memuat player ketika host menekan Play/Pause",
-    "Fitur baru Layar Tetap Menyala saat aplikasi dibuka (otomatis kembali sleep saat di-close/minimize), bisa diatur di Pengaturan"
+    "Nobar auto layar penuh: saat host masuk/keluar mode fullscreen, perangkat viewer ikut masuk/keluar mode layar penuh landscape",
+    "Sinkronisasi layar host lebih lengkap: URL & reload, scroll halaman, perpindahan server/iframe player, kecepatan putar (playbackRate), serta snapshot otomatis saat viewer bergabung atau menekan samakan",
+    "Mode Layar Kecil (Picture-in-Picture / PiP) otomatis saat aplikasi diminimize ketika video sedang diputar, lengkap dengan tombol Play/Pause & menjaga layar tetap menyala selama video PiP berjalan"
   ],
   "updatedAt": "2026-12-30"
 }

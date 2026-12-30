@@ -42,17 +42,18 @@ FileApk/
 ## 2. NontonYukk
 
 - **Folder:** [`NontonYukk/`](./NontonYukk)
-- **File APK:** [`NontonYukk.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/NontonYukk.apk) · ([GitHub Release `v1.3.2`](https://github.com/bobby175/FileApk/releases/download/v1.3.2/NontonYukk.apk))
+- **File APK:** [`NontonYukk.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/NontonYukk.apk) · ([GitHub Release `v1.3.3`](https://github.com/bobby175/FileApk/releases/download/v1.3.3/NontonYukk.apk))
 - **Manifest Update:** [`NontonYukk/version.json`](https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/version.json)
-- **Versi:** `v1.3.2` (`versionCode 6`)
+- **Versi:** `v1.3.3` (`versionCode 7`)
 - **Ukuran:** 1.96 MB
 - **Minimum Android:** Android 7.0 (API 24)
 - **Package:** `com.nontonyukk.app`
-- **SHA-256:** `7f675bdf642aa5ad9163b37aa35c607729f37b7e62ff40d872d200e6bcd719ea`
+- **SHA-256:** `2c0a01110386279217f512f5654b0248d3f4a8e2dfe344c9e3e79f22a1694532`
 
 ### Fitur Utama NontonYukk
-- **Menu Nobar lintas jaringan (Wi-Fi/4G/5G)** dengan kode rahasia room (enkripsi **AES-256-GCM**): saat host membuka link film, pindah episode, atau menekan **Play / Pause / Seek** (termasuk di dalam iframe player), semua teman otomatis ikut sinkron lengkap dengan posisi waktu.
-- **Layar tetap menyala** saat aplikasi dibuka (otomatis kembali sleep saat di-close/minimize), dapat diatur melalui **Pengaturan**.
+- **Menu Nobar lintas jaringan (Wi-Fi/4G/5G)** dengan kode rahasia room (enkripsi **AES-256-GCM**): saat host membuka link film, pindah episode, reload, scroll, ganti server/iframe player, mengubah kecepatan putar, **Play / Pause / Seek**, atau masuk **layar penuh**, perangkat lain otomatis ikut sinkron + snapshot saat viewer bergabung.
+- **Layar kecil (Picture-in-Picture / PiP)** otomatis saat aplikasi diminimize selama video diputar, lengkap dengan tombol Play/Pause dan menjaga layar tetap menyala selama video PiP berjalan.
+- **Layar tetap menyala** saat aplikasi dibuka (otomatis kembali sleep saat di-close/minimize atau video PiP dijeda), dapat diatur melalui **Pengaturan**.
 - **Update langsung di dalam aplikasi** (cek dari `NontonYukk/version.json` + verifikasi SHA-256, unduh dengan progress bar, dan **hapus otomatis file APK setelah update terpasang**).
 - Daftar situs sinkron otomatis secara berkala (tiap 30 menit, plus saat dibuka ulang setelah >15 menit) dari web NontonYukk dengan cache offline.
 - Halaman **Pengaturan** native yang bersih (toggle auto-refresh, status sinkronisasi terakhir, pengecualian situs, salin Private DNS AdGuard, cek update APK).
