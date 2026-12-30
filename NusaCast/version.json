@@ -1,0 +1,54 @@
+{
+  "suiteName": "NusaCast",
+  "publisher": "A.M. Digital Media",
+  "releaseTag": "nusacast-v1.8.8-beta",
+  "releaseUrl": "https://github.com/bobby175/FileApk/releases/tag/nusacast-v1.8.8-beta",
+  "updatedAt": "2026-12-30",
+  "studio": {
+    "appName": "NusaCast Studio",
+    "platform": "windows",
+    "versionName": "1.8.8-beta",
+    "fileName": "NusaCast-Studio-v1.8.8-beta-Setup.exe",
+    "downloadUrl": "https://github.com/bobby175/FileApk/releases/download/nusacast-v1.8.8-beta/NusaCast-Studio-v1.8.8-beta-Setup.exe",
+    "sha256": "aab22b517275a289fe168d9d557147cdce460261566b6f557a673f2f80c2a2d8",
+    "fileSizeBytes": 138482061,
+    "changelog": [
+      "Fitur Cek Update langsung dari dalam aplikasi (manifest FileApk, verifikasi SHA-256, unduh progress bar & jalankan installer, hapus otomatis installer sementara)",
+      "Desain ulang Obsidian Broadcast Console (Mode Gelap & Terang) yang lebih profesional dan ringan tanpa efek blur GPU berat",
+      "Panel RTMP & QR Output kini bertab Ingest | Output serta filter kategori pada Studio Tools"
+    ]
+  },
+  "lite": {
+    "appName": "NusaCast Lite",
+    "platform": "windows",
+    "versionName": "1.0.2-beta",
+    "fileName": "NusaCast-Lite-Setup.exe",
+    "downloadUrl": "https://github.com/bobby175/FileApk/releases/download/nusacast-v1.8.8-beta/NusaCast-Lite-Setup.exe",
+    "sha256": "cbd0f24892713b2d01a05945ccc67da4d015d5b2ea1418a3b547de481e300fc7",
+    "fileSizeBytes": 129901142,
+    "changelog": [
+      "Fitur Cek Update langsung di topbar Lite dengan verifikasi SHA-256 dan pembersihan otomatis file installer sementara",
+      "Desain ulang tema Obsidian Gelap/Terang yang ringan dan seragam dengan NusaCast Studio",
+      "Optimasi performa tampilan monitor tanpa animasi idle berat"
+    ]
+  },
+  "android": {
+    "appName": "NusaCast Live",
+    "packageName": "com.nusacast.live",
+    "platform": "android",
+    "versionCode": 28,
+    "versionName": "1.8.8-beta",
+    "apkFileName": "NusaCast-Live-v1.8.8-beta.apk",
+    "downloadUrl": "https://github.com/bobby175/FileApk/releases/download/nusacast-v1.8.8-beta/NusaCast-Live-v1.8.8-beta.apk",
+    "fallbackUrl": "https://raw.githubusercontent.com/bobby175/FileApk/main/NusaCast/NusaCast-Live.apk",
+    "sha256": "4b87a7381860c5f3c528fa2bc2230fab8929cf8a192b1b82e371059e9c4841d6",
+    "fileSizeBytes": 30465168,
+    "minSdk": 24,
+    "changelog": [
+      "Fitur Cek Update otomatis & manual dari Setelan (manifest FileApk, verifikasi SHA-256, fallback mirror APK, unduh in-app, hapus otomatis APK sementara)",
+      "Perpindahan orientasi Portrait <-> Landscape langsung saat live tanpa menghentikan stream (termasuk watermark & HUD)",
+      "Kontrol Exposure kamera langsung di layar viewfinder seperti kamera bawaan HP",
+      "Perbaikan Crop Berbagi Layar (Screen Share) agar area crop akurat di output RTMP"
+    ]
+  }
+}

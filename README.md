@@ -1,6 +1,6 @@
 # FileApk
 
-Repository penyimpanan terpusat untuk file APK Android — dirapikan dengan **folder terpisah untuk masing-masing aplikasi**.
+Repository penyimpanan terpusat untuk file APK Android & installer aplikasi Windows — dirapikan dengan **folder terpisah untuk masing-masing aplikasi**.
 
 ## Struktur Folder
 
@@ -12,8 +12,12 @@ FileApk/
 ├── NontonYukk/
 │   ├── NontonYukk.apk
 │   └── version.json
-└── ScanPDF/
-    ├── ScanPDF.apk
+├── ScanPDF/
+│   ├── ScanPDF.apk
+│   ├── version.json
+│   └── README.md
+└── NusaCast/
+    ├── NusaCast-Live.apk
     ├── version.json
     └── README.md
 ```
@@ -83,3 +87,22 @@ FileApk/
 - **Alat PDF Lengkap**: Gabung PDF & setarakan ukuran seluruh halaman, ubah ukuran kertas, kompres PDF, rotasi, hapus, urutkan ulang, dan ekstrak halaman ke PDF/PNG.
 - **Brankas Berkas Penting (AES-256-GCM)**: Simpan KTP, KK, Ijazah, NPWP, BPJS dengan kunci Sidik Jari / Kunci Layar HP / PIN Custom, blokir screenshot (`FLAG_SECURE`), dan **Bagikan ke WhatsApp / Drive dalam bentuk PDF ber-password AES-256** (+ watermark verifikasi opsional).
 - **Update langsung di dalam aplikasi** (cek otomatis dari `ScanPDF/version.json`, verifikasi SHA-256, unduh in-app, dan **hapus otomatis file APK setelah selesai diinstal**).
+
+---
+
+## 4. NusaCast (Studio Windows, Lite Windows & Live Android)
+
+- **Folder:** [`NusaCast/`](./NusaCast)
+- **Manifest Update (Semua Edisi):** [`NusaCast/version.json`](https://raw.githubusercontent.com/bobby175/FileApk/main/NusaCast/version.json)
+- **NusaCast Studio (Windows x64):** [`NusaCast-Studio-v1.8.8-beta-Setup.exe`](https://github.com/bobby175/FileApk/releases/download/nusacast-v1.8.8-beta/NusaCast-Studio-v1.8.8-beta-Setup.exe) — `v1.8.8-beta` (132.07 MB)
+- **NusaCast Lite (Windows x64):** [`NusaCast-Lite-Setup.exe`](https://github.com/bobby175/FileApk/releases/download/nusacast-v1.8.8-beta/NusaCast-Lite-Setup.exe) — `v1.0.2-beta` (123.88 MB)
+- **NusaCast Live (Android 7.0+):** [`NusaCast-Live.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/NusaCast/NusaCast-Live.apk) · ([GitHub Release `nusacast-v1.8.8-beta`](https://github.com/bobby175/FileApk/releases/download/nusacast-v1.8.8-beta/NusaCast-Live-v1.8.8-beta.apk)) — `v1.8.8-beta` (`versionCode 28`, 29.05 MB)
+- **Package Android:** `com.nusacast.live`
+- **SHA-256 Studio:** `aab22b517275a289fe168d9d557147cdce460261566b6f557a673f2f80c2a2d8`
+- **SHA-256 Lite:** `cbd0f24892713b2d01a05945ccc67da4d015d5b2ea1418a3b547de481e300fc7`
+- **SHA-256 Android:** `4b87a7381860c5f3c528fa2bc2230fab8929cf8a192b1b82e371059e9c4841d6`
+
+### Fitur Utama NusaCast
+- **NusaCast Studio & Lite (Windows)**: Server MediaMTX terintegrasi (RTMP, WebRTC low-latency, HLS, RTSP), USB Bridge Android, Tailscale, Multi-Restream, Recording MP4, OBS Virtual Camera, scrcpy control, dan desain konsol Obsidian Gelap/Terang yang ringan.
+- **NusaCast Live (Android)**: Publisher kamera & screen share RTMP, perpindahan orientasi **Portrait <-> Landscape langsung saat live** beserta watermark, kontrol **Exposure langsung di layar**, dan **Crop Berbagi Layar** presisi.
+- **Update langsung di dalam aplikasi** (cek otomatis dari `NusaCast/version.json`, verifikasi SHA-256, unduh in-app, fallback mirror APK, dan **hapus otomatis installer/APK sementara setelah terpasang**).
