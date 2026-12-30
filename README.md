@@ -42,16 +42,17 @@ FileApk/
 ## 2. NontonYukk
 
 - **Folder:** [`NontonYukk/`](./NontonYukk)
-- **File APK:** [`NontonYukk.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/NontonYukk.apk) · ([GitHub Release `v1.2.0`](https://github.com/bobby175/FileApk/releases/download/v1.2.0/NontonYukk.apk))
+- **File APK:** [`NontonYukk.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/NontonYukk.apk) · ([GitHub Release `v1.3.0`](https://github.com/bobby175/FileApk/releases/download/v1.3.0/NontonYukk.apk))
 - **Manifest Update:** [`NontonYukk/version.json`](https://raw.githubusercontent.com/bobby175/FileApk/main/NontonYukk/version.json)
-- **Versi:** `v1.2.0` (`versionCode 3`)
-- **Ukuran:** 1.92 MB
+- **Versi:** `v1.3.0` (`versionCode 4`)
+- **Ukuran:** 1.94 MB
 - **Minimum Android:** Android 7.0 (API 24)
 - **Package:** `com.nontonyukk.app`
-- **SHA-256:** `c217d00916578a90f28c1b843f311284708ef0fcf07b99424e1553ace89484d3`
+- **SHA-256:** `51657746ae1a4a62ca6d1d8b2aa6d92e028c4f104f4c8a88d78e318924e04707`
 
 ### Fitur Utama NontonYukk
-- **Update langsung di dalam aplikasi** (cek rilis otomatis tiap 6 jam & manual dari Pengaturan, unduh dengan progress bar, dan **hapus otomatis file APK setelah update terpasang**).
+- **Menu Nobar lintas jaringan (Wi-Fi/4G/5G)** dengan kode rahasia room (enkripsi **AES-256-GCM**): saat host membuka link film atau pindah episode, semua teman otomatis membuka link yang sama + tombol Play/Pause bersama.
+- **Update langsung di dalam aplikasi** (cek dari `NontonYukk/version.json` + verifikasi SHA-256, unduh dengan progress bar, dan **hapus otomatis file APK setelah update terpasang**).
 - Daftar situs sinkron otomatis secara berkala (tiap 30 menit, plus saat dibuka ulang setelah >15 menit) dari web NontonYukk dengan cache offline.
 - Halaman **Pengaturan** native yang bersih (toggle auto-refresh, status sinkronisasi terakhir, pengecualian situs, salin Private DNS AdGuard, cek update APK).
 - Browser streaming bawaan dengan **Anti-Iklan** (3.865+ domain iklan/tracker/popunder), pemblokir popup tab baru, pemblokir redirect berbahaya, dan filter kosmetik/overlay.
