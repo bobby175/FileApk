@@ -1,0 +1,20 @@
+{
+  "appName": "CodeStudio IDE",
+  "packageName": "com.codestudio.ide",
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkFileName": "CodeStudio-IDE.apk",
+  "downloadUrl": "https://github.com/bobby175/FileApk/releases/download/codestudio-v1.1.0/CodeStudio-IDE.apk",
+  "fallbackUrl": "https://raw.githubusercontent.com/bobby175/FileApk/main/CodeStudio/CodeStudio-IDE.apk",
+  "sha256": "2bbf390575d949717cb300e802b26ef3215beee8df306546ddda16c25fcc23c5",
+  "fileSizeBytes": 17589714,
+  "minSdk": 26,
+  "changelog": [
+    "Fitur Cek Update & Unduh APK langsung di dalam aplikasi dengan verifikasi SHA-256",
+    "Auto hapus file APK installer secara otomatis setelah proses update selesai",
+    "Support bahasa & template Arduino/ESP (.ino) + Buka Dengan (Open With) dari File Manager",
+    "Penyimpanan project publik di Documents/CodeStudio + menu Tools titik 3 (Save, Save As, Rename, Duplicate)",
+    "Perbaikan force close server lokal Web/PHP + tombol tutup panel Console"
+  ],
+  "updatedAt": "2026-12-31"
+}
