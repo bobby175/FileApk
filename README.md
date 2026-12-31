@@ -7,7 +7,7 @@ Repository penyimpanan terpusat untuk file APK Android & installer aplikasi Wind
 ```text
 FileApk/
 ├── Catalyst/
-│   ├── Catalyst-v3.9.12-release.apk
+│   ├── Catalyst-v3.9.13-release.apk
 │   └── version.json
 ├── NontonYukk/
 │   ├── NontonYukk.apk
@@ -27,13 +27,13 @@ FileApk/
 ## 1. Catalyst (Keuangan, Bisnis & Resepsi AI)
 
 - **Folder:** [`Catalyst/`](./Catalyst)
-- **File APK:** [`Catalyst-v3.9.12-release.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/Catalyst/Catalyst-v3.9.12-release.apk)
+- **File APK:** [`Catalyst-v3.9.13-release.apk`](https://raw.githubusercontent.com/bobby175/FileApk/main/Catalyst/Catalyst-v3.9.13-release.apk)
 - **Manifest Update:** [`Catalyst/version.json`](https://raw.githubusercontent.com/bobby175/FileApk/main/Catalyst/version.json)
-- **Versi:** `v3.9.12` (`versionCode 38`)
-- **Ukuran:** 37.58 MB
+- **Versi:** `v3.9.13` (`versionCode 39`)
+- **Ukuran:** 37.62 MB
 - **Minimum Android:** Android 7.0 (API 24)
 - **Package:** `com.catalyst.allinone`
-- **SHA-256:** `e19f10602d4612dbde91607f654925ea3bef83b49fdf62d62336144815e4c9a3`
+- **SHA-256:** `56d353283c6652046bb5e4724db03ae117202a7cd17231ab34f12fc0571b42c0`
 
 ### Fitur Utama Catalyst
 - Pencatatan keuangan pribadi, Mode Bisnis (Laba Rugi), dan Rekap Amplop & Kado Resepsi (Cloud Google Sheets / Lokal Offline).
